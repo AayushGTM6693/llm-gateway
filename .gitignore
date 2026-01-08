@@ -1,0 +1,95 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheelhouse/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+env/
+venv/
+.venv/
+venv.bak/
+ENV/
+
+# Python environment markers
+.python-version
+env.lock
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+logs/
+*.sqlite3
+*.db
+
+# Secrets and env files
+.env
+.env.*.local
+secrets.yml
+
+# Build artifacts
+*.egg
+*.whl
+
+# Model and large data artifacts (common for ML/LLM projects)
+*.pt
+*.pth
+*.bin
+*.ckpt
+models/
+checkpoints/
+data/
+dataset/
+cached_*
+downloads/
+
+# Lockfiles / package managers (if repo mixes JS/Python)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Misc
+coverage.xml
+*.orig
