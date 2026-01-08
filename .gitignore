@@ -77,7 +77,6 @@ secrets.yml
 *.pth
 *.bin
 *.ckpt
-models/
 checkpoints/
 data/
 dataset/
